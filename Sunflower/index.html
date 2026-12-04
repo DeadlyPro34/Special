@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunflower Point-Lines</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="canvas-container"></div>
+
+    <div id="ui-overlay" class="ui-overlay">
+      <div class="ui-header">
+        <span class="ui-badge">1</span>
+        <span class="ui-title">Sunflower Point-Lines</span>
+        <button id="toggle-panel" class="ui-icon-btn" title="Toggle controls">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div id="controls-panel" class="controls-panel collapsed">
+        <label class="control-row">
+          <span>Wind Sway</span>
+          <input id="ctrl-wind" type="range" min="0" max="2.5" step="0.05" value="1.0" />
+        </label>
+        <label class="control-row">
+          <span>Point Size</span>
+          <input id="ctrl-point-size" type="range" min="0.5" max="2.2" step="0.05" value="1.0" />
+        </label>
+        <label class="control-row">
+          <span>Line Glow</span>
+          <input id="ctrl-line-opacity" type="range" min="0" max="2" step="0.05" value="1.0" />
+        </label>
+        <label class="control-row">
+          <span>Auto Orbit</span>
+          <input id="ctrl-orbit" type="checkbox" />
+        </label>
+        <div class="control-actions">
+          <button id="btn-reset" class="action-btn">Reset View</button>
+          <button id="btn-regenerate" class="action-btn">New Seed</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hint-bar">Drag to orbit · Scroll to zoom · Right-drag to pan</div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+
